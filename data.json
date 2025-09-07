@@ -1,0 +1,43 @@
+{
+  "intro": {
+  "greeting": "Hi There,",
+  "name": "Your Name",
+  "subtitle": "Full Stack Developer",
+  "profilePic": "profile.jpg"
+},
+  "about": {
+    "bio": "I'm a full-stack developer from Mumbai, currently pursuing ...",
+    "email": "youremail@example.com",
+    "location": "Mumbai, India"
+  },
+  "skills": ["HTML", "CSS", "JavaScript", "React", "Node.js"],
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "Your College",
+      "year": "2022–2026"
+    },
+    {
+      "degree": "High School",
+      "institution": "Your School",
+      "year": "2026 | Completed"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Web Developer (Self-employed)",
+      "period": "Oct 2024 – Present",
+      "details": ""
+    },
+    {
+      "role": "Intern, Web Development at Infosys Springboard",
+      "period": "Mar 2025 – Apr 2025",
+      "details": ""
+    }
+  ],
+  "contact": {
+    "email": "youremail@example.com",
+    "phone": "+91-XXXXXXXXXX"
+  }
+}
+
